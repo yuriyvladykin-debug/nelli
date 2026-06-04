@@ -63,7 +63,7 @@
   .reveal { opacity: 0; transform: translateY(26px); transition: opacity 1s ease, transform 1s ease; }
   .reveal.visible { opacity: 1; transform: translateY(0); }
 
-  section { position: relative; padding: 70px 26px; text-align: center; }
+  section { position: relative; padding: 44px 26px; text-align: center; }
 
   /* ===== HERO — фото на 2/3 экрана ===== */
   .hero { min-height: 100vh; display: flex; flex-direction: column; position: relative; overflow: hidden; }
@@ -84,13 +84,16 @@
 
   .hero-body {
     flex: 1; position: relative; z-index: 3;
-    margin-top: 14px; padding: 0 26px 70px;
+    margin-top: 14px; padding: 0 26px 40px;
     display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
     text-align: center;
   }
   .hero-eyebrow { font-size: 11px; letter-spacing: 5px; text-transform: uppercase; color: var(--gold-bright); text-shadow: 0 1px 10px rgba(0,0,0,0.6); }
   .hero-name { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 66px; line-height: 1; margin: 12px 0 10px; color: var(--cream); text-shadow: 0 2px 26px rgba(0,0,0,0.6); }
-  .hero-age { display: inline-block; font-family: 'Cormorant Garamond', serif; font-size: 22px; letter-spacing: 6px; color: var(--gold); margin-bottom: 16px; }
+  .hero-age { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 16px; }
+  .hero-age .orn-line { width: 46px; height: 1px; background: linear-gradient(90deg, rgba(247,227,173,0) 0%, var(--gold) 100%); }
+  .hero-age .orn-line.right { background: linear-gradient(90deg, var(--gold) 0%, rgba(247,227,173,0) 100%); }
+  .hero-age .orn-mark { font-family: 'Cormorant Garamond', serif; font-size: 28px; color: var(--gold); line-height: 1; text-shadow: 0 0 14px rgba(230,193,120,0.5); }
   .hero-invite { font-size: 13px; letter-spacing: 1px; color: var(--cream); max-width: 290px; line-height: 1.9; }
   .hero-date { margin-top: 20px; font-size: 13px; letter-spacing: 3px; color: var(--blush); }
 
@@ -194,7 +197,7 @@
     <div class="hero-body">
       <div class="hero-eyebrow">Приглашение на день рождения</div>
       <div class="hero-name serif">Нелли</div>
-      <div class="hero-age">· 35 ·</div>
+      <div class="hero-age"><span class="orn-line"></span><span class="orn-mark">&#10086;</span><span class="orn-line right"></span></div>
       <div class="hero-invite">Я буду очень рада видеть тебя в этот вечер</div>
       <div class="hero-date">10 июня 2026 · 19:30</div>
     </div>
