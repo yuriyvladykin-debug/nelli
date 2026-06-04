@@ -66,7 +66,7 @@
   section { position: relative; padding: 44px 26px; text-align: center; }
 
   /* ===== HERO — фото на 2/3 экрана ===== */
-  .hero { min-height: 100vh; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+  .hero { min-height: 100vh; display: flex; flex-direction: column; position: relative; overflow: hidden; padding: 0 26px; }
 
   .hero-photo {
     position: relative; height: 56vh; flex-shrink: 0;
@@ -78,8 +78,8 @@
     background:
       linear-gradient(180deg, rgba(31,14,28,0.5) 0%, rgba(31,14,28,0) 18%, rgba(31,14,28,0) 42%, rgba(31,14,28,1) 82%, rgba(31,14,28,1) 100%);
   }
-  .hero-logo { position: absolute; top: 30px; left: 0; right: 0; z-index: 3; text-align: center; }
-  .hero-logo .logo { font-family: 'Cormorant Garamond', serif; font-size: 28px; letter-spacing: 10px; color: var(--gold-bright); margin-left: 10px; text-shadow: 0 2px 14px rgba(0,0,0,0.6); }
+  .hero-logo { position: relative; z-index: 3; text-align: center; padding: 16px 0 16px; flex-shrink: 0; }
+  .hero-logo .logo { font-family: 'Cormorant Garamond', serif; font-size: 18px; letter-spacing: 7px; color: var(--gold-bright); margin-left: 7px; }
   .hero-logo .logo-sub { font-size: 9px; letter-spacing: 4px; color: var(--cream); text-transform: uppercase; margin-top: 7px; opacity: 0.85; }
 
   .hero-body {
@@ -173,7 +173,7 @@
 
   /* ===== Финал ===== */
   .closing { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 26px; color: var(--cream); line-height: 1.55; }
-  .signature { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--gold); margin-top: 20px; }
+  .signature { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--gold); margin-top: 20px; text-align: right; padding-right: 6px; }
   .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 20px; letter-spacing: 8px; color: var(--gold); margin-top: 10px; margin-left: 8px; }
 
   @media (max-width: 380px) {
@@ -188,12 +188,11 @@
 
   <!-- ЭКРАН 1 — ОБЛОЖКА -->
   <section class="hero">
-    <div class="hero-photo">
-      <div class="hero-logo">
-        <div class="logo">SIXTY</div>
-        <div class="logo-sub">Restaurant · Bar · Moscow</div>
-      </div>
+    <div class="hero-logo">
+      <div class="logo">SIXTY</div>
+      <div class="logo-sub">Restaurant · Bar · Moscow</div>
     </div>
+    <div class="hero-photo"></div>
     <div class="hero-body">
       <div class="hero-eyebrow">Приглашение на день рождения</div>
       <div class="hero-name serif">Нелли</div>
@@ -303,7 +302,6 @@
       <div class="closing serif">Будет тёплый вечер,<br>и я хочу провести его с друзьями</div>
       <div class="signature serif">— Нелли</div>
       <div class="divider"></div>
-      <div class="footer-logo">SIXTY</div>
     </div>
   </section>
 
